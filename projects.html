@@ -1,0 +1,143 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Muriithi Virginia</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <span>MURIITHI <b>VIRGINIA</b><small>Biomedical Engineer | Full-Stack Software Developer</small></span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="expertise.html">Expertise</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="cv.pdf" download class="btn btn-outline"><i class="fa-solid fa-download"></i> Download CV</a>
+    </header>
+
+    <section class="page-head">
+        <p class="eyebrow">MY WORK</p>
+        <h1>Featured <span>Projects</span></h1>
+        <p class="page-intro">Biomedical engineering systems and websites I've built and worked on.</p>
+    </section>
+
+    <section class="showcase">
+        <div class="carousel">
+            <button class="arrow" id="prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="slides">
+                <div class="slide active">
+                    <div class="slide-icon"><i class="fa-solid fa-laptop-medical"></i></div>
+                    <div>
+                        <span class="tag">Biomedical Engineering</span>
+                        <h3>Medical Equipment Maintenance Management System</h3>
+                        <p>A system to register medical equipment, schedule preventive maintenance and track repairs, so equipment stays safe and available for patients.</p>
+                        <a href="#" class="btn btn-outline">View project <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                    <div>
+                        <span class="tag">Biomedical Engineering</span>
+                        <h3>Hospital Medical Equipment Inventory System</h3>
+                        <p>A system to record and track hospital medical equipment, including its location, condition and service history.</p>
+                        <a href="#" class="btn btn-outline">View project <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-icon"><i class="fa-solid fa-globe"></i></div>
+                    <div>
+                        <span class="tag">Website</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A modern, responsive portfolio showcasing my skills, projects and contact details.</p>
+                        <p class="stack">HTML &middot; CSS &middot; JavaScript</p>
+                        <a href="index.html" class="btn btn-outline">View project <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-icon"><i class="fa-solid fa-building"></i></div>
+                    <div>
+                        <span class="tag">Website</span>
+                        <h3>Tech Solutions Company Website</h3>
+                        <p>A website for a fictional IT and digital services company, with Home, About, Services and Contact pages.</p>
+                        <p class="stack">HTML &middot; CSS &middot; JavaScript</p>
+                        <a href="#" class="btn btn-outline">View project <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <button class="arrow" id="next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="dots-row" id="slide-dots"></div>
+    </section>
+
+    <section class="grid-section">
+        <h2>All <span>Projects</span></h2>
+        <div class="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="biomedical">Biomedical</button>
+            <button class="filter" data-filter="websites">Websites</button>
+        </div>
+        <div class="project-grid">
+            <article class="p-card" data-cat="biomedical">
+                <i class="fa-solid fa-laptop-medical"></i>
+                <h3>Medical Equipment Maintenance Management System</h3>
+                <p>Register equipment, schedule preventive maintenance and track repairs.</p>
+                <a href="#" class="p-link">View project &rarr;</a>
+            </article>
+            <article class="p-card" data-cat="biomedical">
+                <i class="fa-solid fa-boxes-stacked"></i>
+                <h3>Hospital Medical Equipment Inventory System</h3>
+                <p>Record and track hospital equipment, its location, condition and service history.</p>
+                <a href="#" class="p-link">View project &rarr;</a>
+            </article>
+            <article class="p-card" data-cat="websites">
+                <i class="fa-solid fa-globe"></i>
+                <h3>Personal Portfolio Website</h3>
+                <p>A modern, responsive portfolio showcasing my skills and work.</p>
+                <p class="stack">HTML &middot; CSS &middot; JavaScript</p>
+                <a href="index.html" class="p-link">View project &rarr;</a>
+            </article>
+            <article class="p-card" data-cat="websites">
+                <i class="fa-solid fa-building"></i>
+                <h3>Tech Solutions Company Website</h3>
+                <p>A website for a fictional IT and digital services company.</p>
+                <p class="stack">HTML &middot; CSS &middot; JavaScript</p>
+                <a href="#" class="p-link">View project &rarr;</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- PASTE YOUR FOOTER HERE -->
+     <footer class="footer">
+    <div class="footer-brand">
+        <h3>MURIITHI <span>VIRGINIA</span></h3>
+        <p>Biomedical Engineer &nbsp;|&nbsp; Full-Stack Software Developer</p>
+    </div>
+
+    <div class="footer-social">
+        <a href="https://github.com/virginiawangui" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="http://linkedin.com/in/muriithi-virginia-694907455" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://mailto:gngmuree6@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://www.google.com/maps/search/kiambu,+kenya" target="-blank" aria-label="Location"><i class="fa-solid fa-location-dot"></i></a>
+    </div>
+
+    <div class="footer-copy">
+        <p>&copy; 2026 Muriithi Virginia. All rights reserved. &#10022; Dream. Build. Innovate.</p>
+        <i class="fa-solid fa-heart-pulse"></i>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
