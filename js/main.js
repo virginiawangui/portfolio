@@ -1,13 +1,22 @@
-// Mobile menu
+// Mobile menu (slide-in panel)
 const navbar = document.querySelector('.navbar');
 const toggle = document.getElementById('menu-toggle');
+
+function setMenu(open) {
+    navbar.classList.toggle('menu-open', open);
+    document.body.classList.toggle('no-scroll', open);
+    toggle.innerHTML = open
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+}
+
 if (navbar && toggle) {
-    toggle.addEventListener('click', () => {
-        const open = navbar.classList.toggle('menu-open');
-        toggle.innerHTML = open
-            ? '<i class="fa-solid fa-xmark"></i>'
-            : '<i class="fa-solid fa-bars"></i>';
-    });
+    toggle.addEventListener('click', () => setMenu(!navbar.classList.contains('menu-open')));
+    navbar.addEventListener('click', (e) => { if (e.target === navbar) setMenu(false); });
+    document.querySelectorAll('.nav-links a').forEach(a =>
+        a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 900) setMenu(false); });
 }
 
 // Fade-in on scroll
