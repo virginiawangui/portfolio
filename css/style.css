@@ -1014,3 +1014,24 @@ body.no-scroll { overflow: hidden; }
         z-index: 998;
     }
 }
+
+/* EXPERTISE PAGE ON PHONES */
+html { overflow-x: hidden; }
+
+@media (max-width: 1000px) {
+    .exp-hero { padding: 40px 5% 10px; }
+    .exp-hero h1 { font-size: 2rem; white-space: normal; text-align: center; }
+    .exp-sub { font-size: 0.95rem; }
+
+    .exp-main { grid-template-columns: 1fr; gap: 28px; padding: 0 5%; }
+    .exp-orb { width: min(300px, 80vw); height: min(300px, 80vw); }
+    .exp-card { padding: 22px; }
+    .exp-icon { width: 60px; height: 60px; font-size: 1.5rem; }
+    .exp-head h2 { font-size: 1.3rem; }
+    .exp-list li { font-size: 0.9rem; gap: 12px; }
+
+    .exp-tools { margin: 50px 5% 30px; padding: 40px 14px 22px; }
+    .tools-row { gap: 22px 8px; }
+    .tool { width: 30%; }
+    .tool i { font-size: 2.2rem; }
+}
